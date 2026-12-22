@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blue Orchard Games</title><meta name="description" content="Blue Orchard Games is a small independent game studio in Canada."><link rel="icon" href="blue-orchard-games-icon-32.png">
+<style>
+:root{--cream:#fbf6ec;--paper:#fffdf8;--navy:#1b2740;--blue:#2b4fc4;--sky:#dfe8ff;--leaf:#cfe6c4;--ink:#3a4256}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 ui-rounded,"SF Pro Rounded","Nunito","Varela Round","Segoe UI",system-ui,sans-serif}
+a{color:var(--blue)}
+.draft{position:relative;z-index:2;background:#f3d9a4;color:#5a4214;text-align:center;font-size:14px;padding:7px}
+.sky{position:absolute;inset:0 0 auto 0;height:420px;overflow:hidden;pointer-events:none;z-index:0}
+.cloud{position:absolute;width:120px;height:40px;background:#fff;border-radius:40px;opacity:.9;animation:drift linear infinite}
+.cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cloud:before{width:54px;height:54px;left:18px;top:-26px}.cloud:after{width:40px;height:40px;left:60px;top:-18px}
+@keyframes drift{from{transform:translateX(-160px)}to{transform:translateX(calc(100vw + 40px))}}
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:flex-end;gap:20px;padding:18px 0}
+header a{color:var(--navy);text-decoration:none;font-weight:600}
+header a:hover{color:var(--blue)}
+.hero{text-align:center;padding:24px 0 8px}
+.hero img{width:300px;max-width:72%}
+.tag{font-size:19px;color:var(--navy);margin:14px 0 0}
+h2{color:var(--navy);font-size:22px;margin:44px 0 14px;text-align:center}
+.game{display:flex;gap:22px;align-items:center;background:var(--paper);border-radius:24px;padding:18px;box-shadow:0 6px 0 #ece3d1,0 14px 30px rgba(27,39,64,.08);text-decoration:none;color:var(--ink);transition:transform .2s}
+.game:hover{transform:translateY(-3px)}
+.game .art{flex:0 0 46%;background:#0a0e1a;border-radius:16px;padding:14px}
+.game .art img{width:100%;display:block;image-rendering:pixelated}
+.game b{color:var(--navy);font-size:20px}
+.pill{display:inline-block;margin-top:10px;background:var(--sky);color:var(--blue);border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600}
+.contact{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.contact a{background:var(--paper);border-radius:18px;text-align:center;padding:10px 18px;text-decoration:none;box-shadow:0 4px 0 #ece3d1;font-weight:600}
+.hills{position:relative;height:120px;margin-top:60px}
+.hills svg{position:absolute;bottom:0;left:0;width:100%;height:120px}
+.trees{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);width:120px;opacity:.95}
+footer{background:#bcd9ae;color:var(--navy);text-align:center;font-size:14px;padding:6px 0 22px}
+footer a{color:var(--navy)}
+.logoideas{background:var(--paper);border:2px dashed #e2c98f;border-radius:20px;padding:14px 16px 18px;margin-top:22px}
+.logoideas h3{margin:0 0 4px;color:var(--navy);font-size:17px;text-align:center}
+.logoideas p.note{margin:0 0 12px;text-align:center;font-size:14px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.lgrid figure{margin:0;background:var(--cream);border-radius:14px;padding:8px 8px 6px;text-align:center}
+.lgrid svg{width:100%;height:auto;display:block}
+.lgrid figcaption{font-size:13px;color:var(--navy);font-weight:600}
+@media (max-width:600px){.game{flex-direction:column}.game .art{flex:none;width:100%}}
+@media (prefers-reduced-motion:reduce){.cloud{animation:none;display:none}.game{transition:none}}
+</style></head><body><div class=sky aria-hidden=true><div class=cloud style="top:60px;transform:scale(1);animation-duration:70s;animation-delay:-10s"></div><div class=cloud style="top:150px;transform:scale(0.7);animation-duration:95s;animation-delay:-50s"></div><div class=cloud style="top:30px;transform:scale(0.55);animation-duration:120s;animation-delay:-80s"></div><div class=cloud style="top:210px;transform:scale(0.85);animation-duration:85s;animation-delay:-30s"></div></div>
+<div class=wrap>
+<header><a href="#about">About</a><a href="#games">Games</a><a href="#contact">Contact</a></header>
+<section class=hero><img src="blue-orchard-games-stacked.svg" alt="Blue Orchard Games"><p class=tag>A small independent game studio in Maple Ridge, British Columbia.</p></section>
+<h2 id=about>About us</h2>
+<p>Blue Orchard Games makes small, replayable, fun games with a sense of humour, for phones, PC and handheld PCs. I hope to fund a small studio if the games can be successful.</p>
+<h2 id=games>Our games</h2>
+<p class=soon>Our first game is in the works. We hope to share more info soon. Thank you!</p>
+<h2 id=contact>Say hello</h2>
+<div class=contact><a href="mailto:press@blueorchardgames.com">Press: press@blueorchardgames.com</a><a href="mailto:support@blueorchardgames.com">Support: support@blueorchardgames.com</a></div>
+</div>
+<div class=hills aria-hidden=true><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 70 Q200 20 420 60 T820 50 T1200 60 V120 H0Z" fill="#d6ebcb"/><path d="M0 95 Q300 60 600 88 T1200 85 V120 H0Z" fill="#bcd9ae"/></svg><img class=trees src="blue-orchard-games-mark.svg" alt=""></div>
+<footer>© 2026 Blue Orchard Games Inc. · Maple Ridge, British Columbia, Canada</footer>
+</body></html>
